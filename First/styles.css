@@ -1,0 +1,15 @@
+.flex-container {
+    display : flex;
+    flex-direction:row;
+    justify-content:space-evenly;
+    border : 1px solid black;
+}
+.flex-item {
+    background-color: #a9effc;
+    border: 1px solid #c9c9c9;
+    height:50px;
+    width: 50px;
+    transition: 1s;
+    text-align: center;
+    align-content: center;
+}
